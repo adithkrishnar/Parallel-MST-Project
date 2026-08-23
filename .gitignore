@@ -1,0 +1,18 @@
+# C++ specific
+*.exe
+*.o
+output.txt
+results.json
+
+# Python backend
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node/Frontend
+node_modules/
+.env.local
+
+# General
+.DS_Store
